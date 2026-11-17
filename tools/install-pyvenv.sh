@@ -8,3 +8,8 @@ index-url = http://mirrors.aliyun.com/pypi/simple/
 [install]
 trusted-host=mirrors.aliyun.com
 EOF
+
+# 安装anaconda
+curl -O https://repo.anaconda.com/archive/Anaconda3-2026.07-1-Linux-x86_64.sh
+bash ~/Anaconda3-2026.07-1-Linux-x86_64.sh
+source ~/.bashrc
