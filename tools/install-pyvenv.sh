@@ -10,6 +10,6 @@ trusted-host=mirrors.aliyun.com
 EOF
 
 # 安装anaconda
-curl -O https://repo.anaconda.com/archive/Anaconda3-2026.07-1-Linux-x86_64.sh
-bash ./Anaconda3-2026.07-1-Linux-x86_64.sh
+curl -o ~/Anaconda3-2026.07-1-Linux-x86_64.sh https://repo.anaconda.com/archive/Anaconda3-2026.07-1-Linux-x86_64.sh
+bash ~/Anaconda3-2026.07-1-Linux-x86_64.sh
 source ~/.bashrc
