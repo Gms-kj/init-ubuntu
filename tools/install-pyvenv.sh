@@ -9,7 +9,9 @@ index-url = http://mirrors.aliyun.com/pypi/simple/
 trusted-host=mirrors.aliyun.com
 EOF
 
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
 # 安装anaconda
-curl -o ~/Anaconda3-2026.07-1-Linux-x86_64.sh https://repo.anaconda.com/archive/Anaconda3-2026.07-1-Linux-x86_64.sh
-bash ~/Anaconda3-2026.07-1-Linux-x86_64.sh
-source ~/.bashrc
+# curl -o ~/Anaconda3-2026.07-1-Linux-x86_64.sh https://repo.anaconda.com/archive/Anaconda3-2026.07-1-Linux-x86_64.sh
+# bash ~/Anaconda3-2026.07-1-Linux-x86_64.sh
+# source ~/.bashrc
