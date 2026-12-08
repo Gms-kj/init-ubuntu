@@ -7,7 +7,7 @@ chmod +x ~/init-ubuntu/tools/*.sh
 ~/init-ubuntu/tools/install-pyvenv.sh
 ~/init-ubuntu/tools/install-nodejs.sh
 ~/init-ubuntu/tools/install-rust.sh
-~/init-ubuntu/tools/install-code.sh
+~/init-ubuntu/tools/install-zed.sh
 ~/init-ubuntu/tools/install-dsh.sh
 
 mkdir ~/application
