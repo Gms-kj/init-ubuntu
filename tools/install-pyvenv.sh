@@ -11,6 +11,14 @@ EOF
 
 curl -LsSf https://astral.sh/uv/install.sh | sh
 
+mkdir -p ~/.config/uv
+cat <<EOF > ~/.config/uv/uv.toml
+[[index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true
+EOF
+
+
 # 安装anaconda
 # curl -o ~/Anaconda3-2026.07-1-Linux-x86_64.sh https://repo.anaconda.com/archive/Anaconda3-2026.07-1-Linux-x86_64.sh
 # bash ~/Anaconda3-2026.07-1-Linux-x86_64.sh
