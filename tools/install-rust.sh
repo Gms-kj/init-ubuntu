@@ -7,5 +7,3 @@ echo 'export RUSTUP_DIST_SERVER=https://mirrors.aliyun.com/rustup' >> ~/.bash_pr
 source ~/.bash_profile
 
 rustup install stable
-
-rustup component add rust-analyzer
