@@ -9,8 +9,8 @@ sudo apt install -y neovim xclip ripgrep fd-find
 sudo mkdir /usr/share/fonts/myfonts
 sudo tar -xJf ~/init-ubuntu/source/JetBrainsMono.tar.xz -C /usr/share/fonts/myfonts/
 # rm -rf ~/init-ubuntu/JetBrainsMono.tar.xz
-rm -rf /usr/share/fonts/myfonts/OFL.txt
-rm -rf /usr/share/fonts/myfonts/README.md
+sudo rm -rf /usr/share/fonts/myfonts/OFL.txt
+sudo rm -rf /usr/share/fonts/myfonts/README.md
 fc-cache -fv
 
 # 安装Neovim插件管理器LazyVim
