@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=ComfyUI
+Exec=uv run main.py --cpu
+Path=/home/admin/application/ComfyUI
+Terminal=false
+Hidden=false
+X-GNOME-Autostart-enabled=true
