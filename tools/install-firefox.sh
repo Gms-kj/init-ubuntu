@@ -1,9 +1,4 @@
 #!/bin/bash
-# 安装 Firefox 浏览器
-echo "Installing Firefox..."
-# 更新软件包列表
-sudo apt update
-
 # 安装 Firefox apt软件源
 # 创建一个保存APT软件库密钥的 keyrings 目录
 sudo install -d -m 0755 /etc/apt/keyrings
