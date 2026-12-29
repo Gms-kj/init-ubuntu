@@ -17,3 +17,6 @@ corepack enable pnpm
 
 # 更换npm镜像源
 pnpm config set registry https://registry.npmmirror.com
+
+# 更新npm
+npm install -g npm@latest
