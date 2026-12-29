@@ -18,6 +18,8 @@ url = "https://pypi.tuna.tsinghua.edu.cn/simple"
 default = true
 EOF
 
+sudo ln -s ~/.local/bin/uv /usr/local/bin/uv
+sudo ln -s ~/.local/bin/uvx /usr/local/bin/uvx
 
 # 安装anaconda
 # curl -o ~/Anaconda3-2026.07-1-Linux-x86_64.sh https://repo.anaconda.com/archive/Anaconda3-2026.07-1-Linux-x86_64.sh
