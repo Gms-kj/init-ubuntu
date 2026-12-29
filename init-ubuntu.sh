@@ -13,3 +13,4 @@ chmod +x ~/init-ubuntu/tools/*.sh
 
 mkdir ~/application
 mkdir ~/projects
+touch ~/.bash_aliases
